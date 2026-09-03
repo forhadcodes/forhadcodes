@@ -1,7 +1,8 @@
+<img width="1376" height="768" alt="image_4120eae5" src="https://github.com/user-attachments/assets/30055db8-37e2-4078-bc70-367932a67196" />
 <h1 align="center">Hi 👋, I'm Forhad Hossain</h1>
 <h3 align="center">Full-Stack Web Designer | Crafting seamless digital experiences with JS, TS, & React</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=forhadcodes&label=Profile%20views&color=0e75b6&style=flat" alt="forhadcodes" /> </p>
+<p align="left"> </p>
 
 - 🌱 I’m currently learning **Deep-diving into React hooks, state management, and building reusable TS components. Learning: Advanced full-stack architectures, API integrations, and server-side rendering.**
 
