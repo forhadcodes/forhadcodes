@@ -4,7 +4,11 @@
 
 <p align="left"> </p>
 
-- 🌱 I’m currently learning **Deep-diving into React hooks, state management, and building reusable TS components. Learning: Advanced full-stack architectures, API integrations, and server-side rendering.**
+- 🌱 currently learning Full stack WEB Development
+- 📫Building Projects to strengthen my development skill.**
+- 📫Learning by real world projects based.**
+- 📫**Deep-diving into React hooks, state management, and building reusable TS components.**
+-  Learning: Advanced full-stack architectures, API integrations, and server-side rendering.**
 
 - 💬 Ask me about **React.js, Next.js (Learning), Tailwind CSS, Bootstrap**
 
