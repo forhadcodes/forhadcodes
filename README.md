@@ -8,7 +8,7 @@
 
 - 💬 Ask me about **React.js, Next.js (Learning), Tailwind CSS, Bootstrap**
 
-- 📫 How to reach me **sumon639424@gmail.com**<img width="1376" height="768" alt="image_4120eae5" src="https://github.com/user-attachments/assets/cd36f39c-0512-47f4-92c2-ea4052de0364" />
+- 📫 How to reach me **sumon639424@gmail.com**
 
 
 - ⚡ Fun fact **I love turning complex problems into elegant, pixel-perfect digital solutions.**
