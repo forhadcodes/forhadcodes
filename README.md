@@ -3,12 +3,12 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Md Forhad Hussain</h1>
-<h3 align="center">Full-Stack Web Developer | Building Modern Web Applications with TypeScript, React, Next.js & Node.js</h3>
+<h3 align="center">Full-Stack Web Developer | Building Scalable Web Apps with Next.js, React, TypeScript & Node.js</h3>
 
 <p align="center">
   <img src="https://komarev.com" alt="Profile Views" />
   <a href="https://vercel.app" target="_blank">
-    <img src="https://shields.io" alt="Live Project" />
+    <img src="https://shields.io" alt="Live Demo" />
   </a>
   <a href="mailto:sumon639424@gmail.com">
     <img src="https://shields.io" alt="Email" />
@@ -22,13 +22,13 @@
 
 ### 👨‍💻 About Me
 
-I am a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, passionate about crafting fast, scalable, and intuitive web applications from database to user interface. I focus on writing clean, modular code and solving real-world problems with modern web technologies.
+I am a **Full-Stack Web Developer** from **Dhaka, Bangladesh**, specializing in the **MERN & Next.js** ecosystem. I focus on building fast, responsive, and user-friendly web applications—from designing clean UI components to architecting secure backend APIs.
 
-- 🔭 **Currently Working On:** Full-stack web applications using **Next.js, React, TypeScript, Express.js, and MongoDB**
-- 🌱 **Deep-Diving Into:** Scalable RESTful APIs, authentication systems, server-side rendering (SSR), and cloud deployment
+- 🔭 **Currently Building:** Full-stack applications using **Next.js (App Router), React, TypeScript, Express.js, and MongoDB**
+- 🌱 **Deep-Diving Into:** Authentication workflows (JWT & Better Auth), payment integrations (Stripe), and server-side rendering (SSR)
 - 💬 **Ask Me About:** JavaScript (ES6+), TypeScript, React, Next.js, Tailwind CSS, Node.js, Express.js, and MongoDB
-- ⚡ **Engineering Philosophy:** Clean, readable code under the hood should match the polish of the user interface
-- 📫 **How to Reach Me:** **sumon639424@gmail.com**
+- ⚡ **Motto:** *Clean, maintainable code under the hood should match the polish of the user interface.*
+- 📫 **Open to Roles:** Frontend, Backend, or Full-Stack Developer — contact me at **sumon639424@gmail.com**
 
 ---
 
@@ -48,17 +48,17 @@ I am a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, passionate a
   </a>
 </p>
 
-#### **Backend & Databases**
+#### **Backend, Databases & Auth**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="Backend & Databases" />
+    <img src="https://skillicons.dev" alt="Backend Skills" />
   </a>
 </p>
 
-#### **DevOps, Cloud & Tools**
+#### **Tools, Deployment & Design**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="Tools & Platforms" />
+    <img src="https://skillicons.dev" alt="Tools" />
   </a>
 </p>
 
@@ -66,12 +66,12 @@ I am a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, passionate a
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech Stack | Repository |
+| Project | Key Features & Description | Tech Stack | Links |
 | :--- | :--- | :--- | :---: |
-| **Bazar Dor** | A full-stack market price tracking web application helping users monitor daily commodity prices seamlessly. | `TypeScript` `Next.js` `React` `Tailwind` | [Code](https://github.com) |
-| **Fit-Log** | A fitness and workout tracking application designed for logging exercise routines and tracking progress over time. | `TypeScript` `React` `Node.js` `MongoDB` | [Code](https://github.com) |
-| **StudioSpace Server** | A RESTful backend API powering studio bookings, secure authentication, and database management. | `JavaScript` `Node.js` `Express` `MongoDB` | [Code](https://github.com) |
-| **DevStack** | A modern, pre-configured starter template built with clean TypeScript architecture and best practices. | `TypeScript` `ESLint` `Prettier` | [Code](https://github.com) |
+| **Salon Booking Platform** | Full-stack salon appointment system with service management, admin dashboard, JWT auth, and Stripe payments. | `Next.js` `React` `Node.js` `MongoDB` `Stripe` | [Live Demo](https://vercel.app) |
+| **Bazar Dor** | E-commerce & market price tracking platform built to help users monitor daily commodity prices in real time. | `TypeScript` `Next.js` `React` `Tailwind` | [GitHub Repo](https://github.com) |
+| **StudioSpace Server** | RESTful backend API powering studio workspace rentals, booking logic, and secure database operations. | `JavaScript` `Node.js` `Express` `MongoDB` | [GitHub Repo](https://github.com) |
+| **Fit-Log** | Workout library and fitness tracking application for logging exercise routines and monitoring progress. | `TypeScript` `React` `Node.js` | [GitHub Repo](https://github.com) |
 
 ---
 
@@ -101,5 +101,5 @@ I am a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, passionate a
 ---
 
 <div align="center">
-  <b>⭐ From <a href="https://github.com/forhadcodes">Md Forhad Hussain</a> — Always building, always learning.</b>
+  <b>⭐ Crafted by <a href="https://github.com/forhadcodes">Md Forhad Hussain</a> — Always building, always learning.</b>
 </div>
