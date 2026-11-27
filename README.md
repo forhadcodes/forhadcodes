@@ -5,13 +5,9 @@
 
 <div align="center">
 
-<img width="100%" src="banner.png" alt="Md Forhad Hussain, Full Stack Developer" />
+<img width="100%" src="image_4120eae5.jpeg" alt="Md Forhad Hussain, Full Stack Developer" />
 
-<img width="100%" src="image_4120eae5.jpeg", type=waving&height=230&color=0:0f2027,50:203a43,100:2c5364&text=Md%20Forhad%20Hussain&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%28MERN%29&descSize=20&descAlignY=58&animation=fadeIn" alt="Md Forhad Hussain banner" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=22D3EE&center=true&vCenter=true&width=640&height=40&lines=I+build+fast%2C+clean+full+stack+web+apps;React+%C2%B7+Next.js+%C2%B7+Node+%C2%B7+MongoDB;Pixel-perfect+UI+with+solid+back-end+logic;Open+to+a+collaborative+dev+team" alt="Typing animation" />
-</a>
 
 <br/>
 
