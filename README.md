@@ -1,13 +1,14 @@
 <div align="center">
-  <img width="100%" alt="Md Forhad Hussain Banner" src="https://github.com/user-attachments/assets/30055db8-37e2-4078-bc70-367932a67196" />
+  <img width="100%" alt="Md Forhad Hussain Banner" src="https://github.com" />
 </div>
 
 <h1 align="center">Hi 👋, I'm Md Forhad Hussain</h1>
-<h3 align="center">Full-Stack Web Developer | Crafting Seamless Digital Experiences with JS, TS, React & Node.js</h3>
+<h3 align="center">Full-Stack Web Developer | Building Modern Web Applications with TypeScript, React, Next.js & Node.js</h3>
 
 <p align="center">
-  <a href="https://forhadsaloon-client.vercel.app" target="_blank">
-    <img src="https://shields.io" alt="Live Demo" />
+  <img src="https://komarev.com" alt="Profile Views" />
+  <a href="https://vercel.app" target="_blank">
+    <img src="https://shields.io" alt="Live Project" />
   </a>
   <a href="mailto:sumon639424@gmail.com">
     <img src="https://shields.io" alt="Email" />
@@ -21,33 +22,40 @@
 
 ### 👨‍💻 About Me
 
-I am a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, focused on building fast, scalable, and user-centric web applications. I enjoy turning complex problems into clean, maintainable code and intuitive interfaces.
+I am a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, passionate about crafting fast, scalable, and intuitive web applications from database to user interface. I focus on writing clean, modular code and solving real-world problems with modern web technologies.
 
-- 🔭 **Currently Building:** Full-stack web applications using **React, Next.js, TypeScript, and Node.js**
-- 🌱 **Deep-Diving Into:** Scalable backend architectures, RESTful APIs, authentication workflows, and server-side rendering
-- 💬 **Ask Me About:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Tailwind CSS, Express.js, and MongoDB
-- ⚡ **Fun Fact:** I believe clean code under the hood should look just as good as the user interface
-- 📫 **Reach Me At:** **sumon639424@gmail.com**
+- 🔭 **Currently Working On:** Full-stack web applications using **Next.js, React, TypeScript, Express.js, and MongoDB**
+- 🌱 **Deep-Diving Into:** Scalable RESTful APIs, authentication systems, server-side rendering (SSR), and cloud deployment
+- 💬 **Ask Me About:** JavaScript (ES6+), TypeScript, React, Next.js, Tailwind CSS, Node.js, Express.js, and MongoDB
+- ⚡ **Engineering Philosophy:** Clean, readable code under the hood should match the polish of the user interface
+- 📫 **How to Reach Me:** **sumon639424@gmail.com**
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Skills & Tech Stack
 
-**Frontend Development**
+#### **Languages**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" alt="Languages" />
+  </a>
+</p>
+
+#### **Frontend Development**
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev" alt="Frontend Skills" />
   </a>
 </p>
 
-**Backend & Databases**
+#### **Backend & Databases**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="Backend Skills" />
+    <img src="https://skillicons.dev" alt="Backend & Databases" />
   </a>
 </p>
 
-**Tools & Platforms**
+#### **DevOps, Cloud & Tools**
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev" alt="Tools & Platforms" />
@@ -58,26 +66,40 @@ I am a **Full-Stack Web Developer** based in **Dhaka, Bangladesh**, focused on b
 
 ### 🚀 Featured Projects
 
-| Project | Overview | Tech Stack | Code |
+| Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :---: |
-| **Bazar Dor** | A market price tracking application designed to help users monitor daily commodity prices easily. | `TypeScript` `React` `Tailwind` | [View Repo](https://github.com) |
-| **Fit-Log** | A workout and fitness tracking web app for logging exercise routines and monitoring progress. | `TypeScript` `React` `Node.js` | [View Repo](https://github.com) |
-| **StudioSpace Server** | A RESTful backend API managing studio workspace bookings, authentication, and database operations. | `JavaScript` `Node.js` `Express` `MongoDB` | [View Repo](https://github.com) |
-| **DevStack** | A clean, pre-configured starter template built with modern TypeScript conventions. | `TypeScript` | [View Repo](https://github.com) |
+| **Bazar Dor** | A full-stack market price tracking web application helping users monitor daily commodity prices seamlessly. | `TypeScript` `Next.js` `React` `Tailwind` | [Code](https://github.com) |
+| **Fit-Log** | A fitness and workout tracking application designed for logging exercise routines and tracking progress over time. | `TypeScript` `React` `Node.js` `MongoDB` | [Code](https://github.com) |
+| **StudioSpace Server** | A RESTful backend API powering studio bookings, secure authentication, and database management. | `JavaScript` `Node.js` `Express` `MongoDB` | [Code](https://github.com) |
+| **DevStack** | A modern, pre-configured starter template built with clean TypeScript architecture and best practices. | `TypeScript` `ESLint` `Prettier` | [Code](https://github.com) |
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Analytics & Activity
 
 <div align="center">
   <table>
     <tr>
       <td align="center">
-        <img height="170" src="https://vercel.app" alt="Forhad's GitHub Stats" />
+        <img height="175" src="https://vercel.app" alt="Forhad's GitHub Stats" />
       </td>
       <td align="center">
-        <img height="170" src="https://vercel.app" alt="Most Used Languages" />
+        <img height="175" src="https://vercel.app" alt="Most Used Languages" />
       </td>
     </tr>
   </table>
+</div>
+
+<div align="center">
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://vercel.app" alt="Contribution Graph" />
+</div>
+
+---
+
+<div align="center">
+  <b>⭐ From <a href="https://github.com/forhadcodes">Md Forhad Hussain</a> — Always building, always learning.</b>
 </div>
